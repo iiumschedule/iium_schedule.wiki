@@ -1,7 +1,6 @@
 # :rocket: Publishing flow
 
-> _Content relevance for maintainers_
-
+> _Content are relevant for maintainers_
 
 Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **Web** & **Windows**), ensuring the release delivery to those platforms is crucial.
 
@@ -30,8 +29,8 @@ flowchart TB
 
 Note:
 
-* `*`: Hosting channel: `staging` if **pre-release** else `live`.
-* `**`: Skip if **pre-release**.
+* `* `: Skip if **pre-release** (no need to publish to Google Play Store).
+* `**`: Hosting channel: `staging` if **pre-release** else `live`.
 
 Stop here if the release is a **pre-release**. Otherwise, continue with the following steps.
 ___
