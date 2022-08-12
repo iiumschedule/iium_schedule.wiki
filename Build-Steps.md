@@ -1,2 +1,3 @@
-# 🛠️ Guide to build the app
+# :wrench: Building the app
+
 
