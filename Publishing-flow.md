@@ -17,8 +17,8 @@ flowchart TB
   A-->B---C[/"apk(s)"/]
   B---F[/"aab*"/]-->K[Add to artifacts]
   A-->D-->G[Deploy to Firebase**]
-  A-->E-->H[/exe/]
-  E-->I[/msix/]
+  A-->E---H[/exe/]
+  E---I[/msix/]
   C-->J
   H-->J
   I-->J[Add to release assets]
