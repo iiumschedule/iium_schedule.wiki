@@ -4,6 +4,8 @@
 
 Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **Web** & **Windows**), ensuring the release delivery to those platforms is crucial.
 
+Before release, bump the version of the app in `pubspec.yaml` file. The versioning is based on [SemVer](https://semver.org/). Also, update the Windows version in msix block and in the inno setup file.
+
 A new release is created through the GitHub releases (applicable for both **pre-release** and **stable** release). Once the release is published, an [action](https://github.com/iqfareez/iium_schedule/actions/workflows/build_all.yml) will kick off to build the necessary artifacts.
 
 The simplified action workflow is illustrated below:
@@ -47,13 +49,13 @@ flowchart LR
     D-->F
     E-->F((Finish))
 ```
-Note that that once submitted, the changes are not immediate. They will check and approve those releases.
+Note that that once submitted, it will go through the approval process. So, the changes are not immediate (hours to sometimes days).
 
 Finally, update the [website](https://iiumschedule.iqfareez.com/) with the latest information.
 * [Release notes](https://iiumschedule.iqfareez.com/changelog) 
   * Update release notes
   * Update version number (for general & Windows)
 * [Downloads](https://iiumschedule.iqfareez.com/downloads) 
-  * Update download link (for `.exe` & `.msi` only)
+  * No need to do anything, the links will be automatically fetched from the latest releases.
 
 Alhamdulillah, now you have completed the app releases.
