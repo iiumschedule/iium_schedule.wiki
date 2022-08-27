@@ -45,9 +45,13 @@ flowchart LR
     A-->B[Download .aab from <b>artifacts</b>]
     A-->C[Get .exe download link from <b>assets</b>]
     B-->D[Submit to <b>Google Play Store</b>]
-    C-->E[Submit to <b>winget-pkgs</b>]
+    C-->E[Submit to <b>winget-pkgs*</b>]
     D-->F
     E-->F((Finish))
+```
+*Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
+```ps
+wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (hours to sometimes days).
 
