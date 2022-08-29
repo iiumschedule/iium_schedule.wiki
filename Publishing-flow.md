@@ -53,7 +53,9 @@ flowchart LR
 ```ps
 wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
-Note that that once submitted, it will go through the approval process. So, the changes are not immediate (hours to sometimes days).
+Installer Architecture: `x64` (Double check)
+
+Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
 
 Finally, update the [website](https://iiumschedule.iqfareez.com/) with the latest information.
 * [Release notes](https://iiumschedule.iqfareez.com/changelog) 
