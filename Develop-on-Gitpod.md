@@ -50,7 +50,7 @@ development workflow.
 For a more detailed help message, press "h". To quit, press "q".
 ```
 
-Notice that is says our app is served at `http://localhost:41219`. Take note on the port, in this case the app is running on port `41219`.
+Notice that it says our app is served at `http://localhost:41219`. Take note on the port, in this case the app is running on port `41219`.
 
 ![Screenshot 2022-09-15 150504](https://user-images.githubusercontent.com/60868965/190338192-92a4c0d6-a31e-49ac-aeab-22229e4c0210.jpg)
 

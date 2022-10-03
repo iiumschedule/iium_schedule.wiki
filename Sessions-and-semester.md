@@ -11,7 +11,7 @@ const String kDefaultSession = '2021/2022';
 
 * `kSessions`: List of sessions that is available, usually it follow this pattern `[Past session, current session, next session]`. Try to limit to **three** values only.
 * `kDefaultSession`: The current academic session.
-* `kDefaultSemester`: The current semester. (1/2/3)
+* `kDefaultSemester`: The current semester. (eg: 1/2/3)
 
 ## When to update
 
