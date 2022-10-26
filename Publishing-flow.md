@@ -53,7 +53,8 @@ flowchart LR
 ```ps
 wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
-Installer Architecture: `x64` (Double check)
+For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the installer architecture to `x64`. You can
+also watch video on submitting update [here](https://youtu.be/mTGUljXyODw).
 
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
 
