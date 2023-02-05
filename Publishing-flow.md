@@ -31,11 +31,12 @@ flowchart TB
 
 Note:
 
-* `* `: Skip if **pre-release** (no need to publish to Google Play Store).
-* `**`: Hosting channel: `staging` if **pre-release** else `live`.
+- `* `: Skip if **pre-release** (no need to publish to Google Play Store).
+- `**`: Hosting channel: `staging` if **pre-release** else `live`.
 
 Stop here if the release is a **pre-release**. Otherwise, continue with the following steps.
-___
+
+---
 
 Then, maintainers need to submit publishing to some platforms.
 
@@ -49,20 +50,23 @@ flowchart LR
     D-->F
     E-->F((Finish))
 ```
-*Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
+
+\*Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
+
 ```ps
 wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
-For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the installer architecture to `x64`. You can
-also watch video on submitting update [here](https://youtu.be/mTGUljXyODw).
+
+For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture on both architecture to `x64`. [Here's some example](https://youtu.be/mTGUljXyODw).
 
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
 
 Finally, update the [website](https://iiumschedule.iqfareez.com/) with the latest information.
-* [Release notes](https://iiumschedule.iqfareez.com/changelog) 
-  * Update release notes
-  * Update version number (for general & Windows)
-* [Downloads](https://iiumschedule.iqfareez.com/downloads) 
-  * No need to do anything, the links will be automatically fetched from the latest releases.
+
+- [Release notes](https://iiumschedule.iqfareez.com/changelog)
+  - Update release notes
+  - Update version number (for general & Windows)
+- [Downloads](https://iiumschedule.iqfareez.com/downloads)
+  - No need to do anything, the links will be automatically fetched from the latest releases from GitHub.
 
 Alhamdulillah, now you have completed the app releases.

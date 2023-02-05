@@ -1,15 +1,19 @@
 Gitpod is a **dev environment as a service** platform, allow you to quickly develop applications without setup the code editor, tools, dependencies etc.
 
+_The development environment is particularly limited. You can only develop for Flutter web. See [here](<https://code.visualstudio.com/docs/remote/codespaces#:~:text=Flutter%20(and%20Flutter%20development%20overall)>)._
+
 ## Getting started
 
 Click on **Open on Gitpod** button from the [README](https://github.com/iqfareez/iium_schedule#construction). Login to Gitpod and wait for the prebuild to complete.
 
 ![Screenshot 2022-09-15 145049](https://user-images.githubusercontent.com/60868965/190338126-c02ea49c-7f58-485a-b83e-6a2b30d74fb3.jpg)
 
-To verify Flutter is ready on our remote machine, run: 
+To verify Flutter is ready on our remote machine, run:
+
 ```
 flutter doctor
 ```
+
 Output will look something like this
 
 ```bash
@@ -54,7 +58,7 @@ Notice that it says our app is served at `http://localhost:41219`. Take note on 
 
 ![Screenshot 2022-09-15 150504](https://user-images.githubusercontent.com/60868965/190338192-92a4c0d6-a31e-49ac-aeab-22229e4c0210.jpg)
 
-So, on the sidebar of the editor, click on **Remote Explorer** and find the correct port. By default, the port is private, to make it public (so that we can access), click on the lock icon. 
+So, on the sidebar of the editor, click on **Remote Explorer** and find the correct port. By default, the port is private, to make it public (so that we can access), click on the lock icon.
 
 ![Screenshot 2022-09-15 150516](https://user-images.githubusercontent.com/60868965/190338222-e03b4d39-a719-4637-8c4d-3c71ff0d5fce.jpg)
 
