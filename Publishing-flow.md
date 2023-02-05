@@ -4,7 +4,7 @@
 
 Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **Web** & **Windows**), ensuring the release delivery to those platforms is crucial.
 
-Before release, bump the version of the app in `pubspec.yaml` file. The versioning is based on [SemVer](https://semver.org/). Also, update the Windows version in msix block and in the inno setup file.
+Before release, bump the version of the app in `pubspec.yaml` file. The versioning is based on [SemVer](https://semver.org/) _(kinda, read more [here](./Versioning)_). Also, update the Windows version in msix block and in the inno setup file.
 
 A new release is created through the GitHub releases (applicable for both **pre-release** and **stable** release). Once the release is published, an [action](https://github.com/iqfareez/iium_schedule/actions/workflows/build_all.yml) will kick off to build the necessary artifacts.
 
