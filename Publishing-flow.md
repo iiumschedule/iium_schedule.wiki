@@ -1,14 +1,12 @@
-# :rocket: Publishing flow
-
 > _Content are relevant for maintainers_
 
 Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **Web** & **Windows**), ensuring the release delivery to those platforms is crucial.
 
 Before release, bump the version of the app in `pubspec.yaml` file. The versioning is based on [SemVer](https://semver.org/) _(kinda, read more [here](./Versioning)_). Also, update the Windows version in msix block and in the inno setup file.
 
-A new release is created through the GitHub releases (applicable for both **pre-release** and **stable** release). Once the release is published, an [action](https://github.com/iqfareez/iium_schedule/actions/workflows/build_all.yml) will kick off to build the necessary artifacts.
+A new release is created through the GitHub releases (applicable for both **pre-release** and **stable** release). Once the release is published, an action ([`build_all.yml`](https://github.com/iqfareez/iium_schedule/actions/workflows/build_all.yml)) will automatically triggered to build the necessary artifacts.
 
-The simplified action workflow is illustrated below:
+Below is visualized flow of the release process:
 
 ```mermaid
 flowchart TB
@@ -17,7 +15,7 @@ flowchart TB
   D[Build Web]
   E[Build Windows]
   A-->B---C[/"apk(s)"/]
-  B---F[/"aab*"/]-->K[Add to artifacts]
+  B---F[/"aab*"/]-->K[Upload to Google Play*]
   A-->D-->G[Deploy to Firebase**]
   A-->E---H[/exe/]
   E---I[/msix/]
@@ -43,11 +41,10 @@ Then, maintainers need to submit publishing to some platforms.
 ```mermaid
 flowchart LR
     A((A))
-    A-->B[Download .aab from <b>artifacts</b>]
+    A-->B[Open <b>Google Play Store</b> to complete the releases]
     A-->C[Get .exe download link from <b>assets</b>]
-    B-->D[Submit to <b>Google Play Store</b>]
+    B-->F
     C-->E[Submit to <b>winget-pkgs*</b>]
-    D-->F
     E-->F((Finish))
 ```
 
@@ -57,15 +54,17 @@ flowchart LR
 wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
 
-For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture on both architecture to `x64`. [Here's some example](https://youtu.be/mTGUljXyODw).
+> **Note**
+> Replace `<versionnumber>` with the Windows release version number convention. Read more [here](/Versioning.md/#stable-release).
+
+For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
 
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
 
 Finally, update the [website](https://iiumschedule.iqfareez.com/) with the latest information.
 
 - [Release notes](https://iiumschedule.iqfareez.com/changelog)
-  - Update release notes
-  - Update version number (for general & Windows)
+  - Add new release notes
 - [Downloads](https://iiumschedule.iqfareez.com/downloads)
   - No need to do anything, the links will be automatically fetched from the latest releases from GitHub.
 
