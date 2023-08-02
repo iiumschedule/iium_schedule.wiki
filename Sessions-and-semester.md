@@ -18,6 +18,12 @@ const int kDefaultSemester = 2;
 
 The best time to change the value is around the prereg period.
 
+> The human being is called “insaan” in the Quran, a term that shares the same linguistic root as the verb “to forget”.
+
+Human beings tend to be forgetful. You can use [this issue #95](https://github.com/iqfareez/iium_schedule/issues/95) to set a reminder prior to the prereg period.
+
+See prereg period here: https://myapps.iium.edu.my/StudentOnline/tt.html
+
 ## Future implementation
 
 I might consider to implement [Remote Config](https://firebase.google.com/docs/remote-config) to update the sessions and semester value. So, we don't need to issue a new update for just a small changes.
