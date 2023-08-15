@@ -35,12 +35,4 @@ Note
 
 - For **Web**, the `web-renderer` needs to be explicitly set to `canvaskit`. Some feature of the app may not working correctly in `html` renderer. See issue [#17](https://github.com/iqfareez/iium_schedule/issues/17).
 
-### iOS
-
-I am not targetting iOS platform for now due to resource constraints. If you want to run the app on iOS, you need to add iOS to the project
-
-```bash
-flutter create . --platforms=ios
-```
-
-If you have successfully run the app on iOS, it would be really helpful if you can make a pull request. So, other people can run the app on iOS too.
+- For **iOS** and **MacOS**, there is currently work in progress [here](https://github.com/iqfareez/iium_schedule/tree/platforms/ios-macos) to add support and test the on the platforms.
