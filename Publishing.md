@@ -12,17 +12,17 @@ Below is visualized flow of the release process:
 flowchart TB
   A((Start))
   B[Build Android]
-  D[Build Web]
+  D[Build Mac OS]
   E[Build Windows]
   A-->B---C[/"apk(s)"/]
   B---F[/"aab*"/]-->K[Upload to Google Play*]
-  A-->D-->G[Deploy to Firebase**]
+  A-->D-->G[/dmg/]
   A-->E---H[/exe/]
   E---I[/msix/]
   C-->J
   H-->J
-  I-->J[Add to release assets]
-  G-->L
+  I-->J
+  G-->J[Add to release assets]
   K-->L
   J-->L((A))
 ```
@@ -30,7 +30,6 @@ flowchart TB
 Note:
 
 - `* `: Skip if **pre-release** (no need to publish to Google Play Store).
-- `**`: Hosting channel: `staging` if **pre-release** else `live`.
 
 Stop here if the release is a **pre-release**. Otherwise, continue with the following steps.
 
@@ -45,21 +44,29 @@ flowchart LR
     A-->C[Get .exe download link from <b>assets</b>]
     B-->F
     C-->E[Submit to <b>winget-pkgs*</b>]
-    E-->F((Finish))
+    E-->F
+    A-->D[Update Homebrew Cask]
+    D-->F((Finish))
 ```
 
-\*Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
+### Submit to Winget
+
+Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
 
 ```ps
 wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> --interactive
 ```
 
-> **Note**
+> [!NOTE]
 > Replace `<versionnumber>` with the Windows release version number convention. Read more [here](https://github.com/iiumschedule/iium_schedule/wiki/Versioning#examples).
 
 For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
 
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
+
+### Update Homebrew formula
+
+Simply run the [Update IIUMSchedule Cask](https://github.com/iiumschedule/homebrew-iiumschedule/actions/workflows/update_cask.yml). It will fetches the latest release tag and update the Homebrew formula.
 
 Finally, update the [website](https://iiumschedule.iqfareez.com/) with the latest information.
 
