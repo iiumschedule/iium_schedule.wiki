@@ -55,7 +55,7 @@ wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> -
 ```
 
 > **Note**
-> Replace `<versionnumber>` with the Windows release version number convention. Read more [here](../wiki/Versioning.md/#stable-release).
+> Replace `<versionnumber>` with the Windows release version number convention. Read more [here](https://github.com/iiumschedule/iium_schedule/wiki/Versioning#examples).
 
 For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
 
