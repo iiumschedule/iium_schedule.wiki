@@ -1,6 +1,6 @@
 > _Content are relevant for maintainers_
 
-Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **Web** & **Windows**), ensuring the release delivery to those platforms is crucial.
+Since IIUM Schedule app is supported for multiple platforms (currently **Android**, **MacOS** & **Windows**), ensuring the release delivery to those platforms is crucial.
 
 Before release, bump the version of the app in `pubspec.yaml` file. The versioning is based on [SemVer](https://semver.org/) _(kinda, read more [here](https://github.com/iiumschedule/iium_schedule/wiki/Versioning#examples)_). Also, update the Windows version in msix block and in the inno setup file.
 
@@ -62,11 +62,11 @@ wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> -
 
 Paste the .exe release link when asked. Paste the same link for both installers.
 
-![wingetcreate link url](https://github.com/iiumschedule/iium_schedule/assets/60868965/abb95169-26bc-4e4c-8058-b1bf9c706efe)
+<img width="1235" height="628" alt="wingetcreate iumschedule" src="https://github.com/user-attachments/assets/1e5d7125-aaea-40c7-aa9f-ddb8340ae529" />
 
 For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
 
-Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days).
+Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days). See previous PR submissions [here](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed).
 
 ### Update Homebrew formula
 
