@@ -62,7 +62,7 @@ wingetcreate update MuhammadFareezIqmal.IIUMSchedule --version <versionnumber> -
 
 Paste the .exe release link when asked. Paste the same link for both installers.
 
-<img width="1235" height="628" alt="wingetcreate iumschedule" src="https://github.com/user-attachments/assets/1e5d7125-aaea-40c7-aa9f-ddb8340ae529" />
+![wingetcreate iiumschedule](https://github.com/user-attachments/assets/1e5d7125-aaea-40c7-aa9f-ddb8340ae529)
 
 For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
 
