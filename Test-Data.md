@@ -2,11 +2,13 @@ Below is the test data you can use when debugging in development.
 
 ## Schedule data
 
-Session 2022/2023, Semester 2
+Session 2024/2025, Semester 2. Kulliyyah Engine.
 
 ```json
-[{"courseCode":"CCRN 3152","section":1},{"courseCode":"MANU 4211","section":1},{"courseCode":"MCTE 4314","section":2},{"courseCode":"MCTE 4327","section":1},{"courseCode":"MCTE 4334","section":2},{"courseCode":"MCTE 4362","section":1},{"courseCode":"MCTE 4399","section":1}]
+[{"courseCode":"AERO 4200","section":1},{"courseCode":"MATH 1310","section":1},{"courseCode":"MCTE 3352","section":1},{"courseCode":"MFGA 3342","section":2},{"courseCode":"EECE 3341","section":1},{"courseCode":"EECE 4141","section":1},{"courseCode":"EECE 4351","section":1}]
 ```
+
+\* The subjects is selected at random
 
 ## Final exam data
 
