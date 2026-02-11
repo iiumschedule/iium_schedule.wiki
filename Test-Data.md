@@ -10,6 +10,10 @@ Session 2024/2025, Semester 2. Kulliyyah Engine.
 
 \* The subjects is selected at random
 
+To get the test JSON, you can use [I'malum](https://iiumschedule.iqfareez.com/docs/extract/imaluum/). If you no longer access to I-Ma'lum (eg you already graduated), try to pick random subjects from [IIUM Subject Browser](https://myapps.iium.edu.my/StudentOnline/schedule1.php) to IIUM Schedule app, and see if the subjects overlaps (remove the one that overlaps). Then, you can use `Copy JSON*` button to get the JSON (This button only shows on Debug Mode).
+
+<img width="423" height="367" alt="Screenshot 2026-02-11 at 11 08 32 PM" src="https://github.com/user-attachments/assets/466b5b7d-c109-43a3-b74a-5c2473084479" />
+
 ## Final exam data
 
 Session 2022/2023, Semester 2
