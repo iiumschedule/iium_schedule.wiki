@@ -40,12 +40,11 @@ Then, maintainers need to submit publishing to some platforms.
 ```mermaid
 flowchart LR
     A((A))
-    A-->B[Open <b>Google Play Store</b> to complete the releases]
-    A-->C[Get .exe download link from <b>assets</b>]
+    A-->|Android| B[Open <b>Google Play Store</b> to complete the releases]
     B-->F
-    C-->E[Submit to <b>winget-pkgs*</b>]
+    A-->|Windows| E[Submit to <b>winget-pkgs*</b>]
     E-->F
-    A-->D[Update Homebrew Cask]
+    A-->|MacOS| D[Update Homebrew Cask]
     D-->F((Finish))
 ```
 
