@@ -56,6 +56,8 @@ flowchart LR
 
 ### Submit to Winget
 
+See this [link](https://youtu.be/WUhyH1DZgzc)for a quick video walkthrough.
+
 Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
 
 ```ps
@@ -69,7 +71,7 @@ Paste the .exe release link when asked. Paste the same link for both installers.
 
 ![wingetcreate iiumschedule](https://github.com/user-attachments/assets/1e5d7125-aaea-40c7-aa9f-ddb8340ae529)
 
-For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`. [Here's demo](https://youtu.be/mTGUljXyODw).
+For some reason, submitting with architecture x86 will cause CI failing. To avoid this, change the architecture for both installers to `x64`.
 
 Note that that once submitted, it will go through the approval process. So, the changes are not immediate (can be hours or days). See previous PR submissions [here](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed).
 
