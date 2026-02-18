@@ -56,7 +56,7 @@ flowchart LR
 
 ### Submit to Winget
 
-See this [link](https://youtu.be/WUhyH1DZgzc)for a quick video walkthrough.
+> See this [link](https://youtu.be/WUhyH1DZgzc) for a quick video walkthrough.
 
 Submit to [winget-pkgs](https://github.com/microsoft/winget-pkgs) using [**wingetcreate**](https://github.com/microsoft/winget-create). Example command:
 
