@@ -16,8 +16,8 @@ To get the test JSON, you can use [I'malum](https://iiumschedule.iqfareez.com/do
 
 ## Final exam data
 
-Session 2022/2023, Semester 2
+The data is mocked
 
 ```json
-[{"courseCode":"MCTE 4362","title":"ROBOTIC HARDWARE SYSTEMS","section":1,"date":"07/07/2023","time":"AM","venue":"BANQUET (ICC)","seat":245},{"courseCode":"MANU 4211","title":"TECHNOLOGY ENTREPRENEURSHIP","section":1,"date":"13/07/2023","time":"PM","venue":"EO-ENGIN EXAM HALL 3","seat":23},{"courseCode":"MCTE 4314","title":"DIGITAL SIGNAL PROCESSING","section":1,"date":"17/07/2023","time":"AM","venue":"BANQUET (ICC)","seat":177},{"courseCode":"MCTE 4327","title":"SOFTWARE ENGINEERING","section":1,"date":"20/07/2023","time":"AM","venue":"EO-ENGIN EXAM HALL 4","seat":121},{"courseCode":"MCTE 4334","title":"POWER ELECTRONICS AND DRIVES","section":2,"date":"21/07/2023","time":"AM","venue":"EO-ENGIN EXAM HALL 3","seat":87}]
+[{"courseCode":"MCTE 4362","title":"ROBOTIC HARDWARE SYSTEMS","section":1,"date":"07/07/2026","time":"AM","venue":"BANQUET (ICC)","seat":245},{"courseCode":"MANU 4211","title":"TECHNOLOGY ENTREPRENEURSHIP","section":1,"date":"13/07/2026","time":"PM","venue":"EO-ENGIN EXAM HALL 3","seat":23},{"courseCode":"MCTE 4314","title":"DIGITAL SIGNAL PROCESSING","section":1,"date":"17/07/2026","time":"AM","venue":"BANQUET (ICC)","seat":177},{"courseCode":"MCTE 4327","title":"SOFTWARE ENGINEERING","section":1,"date":"20/07/2026","time":"AM","venue":"EO-ENGIN EXAM HALL 4","seat":121},{"courseCode":"MCTE 4334","title":"POWER ELECTRONICS AND DRIVES","section":2,"date":"21/07/2026","time":"AM","venue":"EO-ENGIN EXAM HALL 3","seat":87}]
 ```
